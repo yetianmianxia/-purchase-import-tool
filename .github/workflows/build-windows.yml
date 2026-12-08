@@ -20,7 +20,7 @@
           run: pip install openpyxl tkinterdnd2 pyinstaller
 
         - name: Build
-          run: pyinstaller --onedir --noconfirm --collect-all tkinterdnd2 --name PurchaseImportTool "采购单导入工具.py"
+          run: pyinstaller --onedir --windowed --noconfirm --collect-all tkinterdnd2 --name PurchaseImportTool "采购单导入工具.py"
 
         - name: Zip
           shell: pwsh
